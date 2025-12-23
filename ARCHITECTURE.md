@@ -56,10 +56,10 @@ The Penum VPN client is designed as a layered system that captures OS network tr
 - Translates IP packets to SOCKS5 requests
 - Manages connection establishment and data transfer
 
-### 6. UI Layer (Tauri/React - to be implemented)
-- Provides user-friendly interface for VPN control
-- Displays connection status and statistics
-- Implements permission prompts
+### 6. UI Layer (Tauri + Next.js)
+- Provides the desktop UI using Tauri with an embedded Next.js frontend
+- Displays connection status, relay count, latency, and location
+- Talks to the Rust backend via Tauri commands for real-time updates
 
 ## Data Flow
 

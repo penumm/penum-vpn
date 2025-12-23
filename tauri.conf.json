@@ -1,0 +1,33 @@
+{
+  "productName": "Penum VPN",
+  "version": "0.1.0",
+  "identifier": "com.penum.vpn",
+  "build": {
+    "frontendDist": "./ui/out"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Penum VPN",
+        "width": 400,
+        "height": 300,
+        "resizable": false,
+        "fullscreen": false
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ]
+  }
+}
